@@ -1,0 +1,61 @@
+# UNTESTED HERE: written on Windows, where GitHub Actions cannot be run. Check the first run.
+#
+# 1. On every push: install, fetch the pinned official repo, build, run the unit tests, the
+#    browser tests and the official Stage 1 check, on Linux (the platform the checker's README
+#    says it was written for).
+# 2. Every night until the judging window ends: run the organisers' CURRENT checker against
+#    the LIVE sites. Set two repository variables: BENCHWISE_URL and HUB_URL.
+name: handrail
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci || npm install
+      - run: node tools/setup.mjs
+      - run: node tools/sync-runtime.mjs
+      - run: node tools/build.mjs
+      - run: node tools/final-check.mjs
+        env:
+          CHROME: /usr/bin/google-chrome
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: final-report
+          path: docs/FINAL_REPORT.md
+
+  live:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci || npm install
+      # The checker is fetched at the tip of main on purpose: the organisers run their CURRENT
+      # one. (The build and tests use the pinned commit.)
+      - run: git clone --depth 1 https://github.com/cognizant-ai-labs/agentic-web.git _reference/agentic-web
+      - name: Benchwise
+        if: vars.BENCHWISE_URL != ''
+        run: node tools/check-gate.mjs benchwise --url "${{ vars.BENCHWISE_URL }}"
+        env:
+          CHROME: /usr/bin/google-chrome
+      - name: Hub
+        if: vars.HUB_URL != ''
+        run: node tools/check-gate.mjs hub --url "${{ vars.HUB_URL }}"
+        env:
+          CHROME: /usr/bin/google-chrome

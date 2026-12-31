@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Consortium Hub tracks which witnessed assay results a multi-lab consortium still needs, and asks each partner lab's notebook how to provide them.">
+    <title>Consortium Hub · multi-lab coordination</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="fx.css">
+    <link rel="stylesheet" href="hub-extra.css">
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="fx/fx.js"></script>
+    <script type="module" src="hub-links.js"></script>
+    <script type="module" src="js/hub-demo-boot.js"></script>
+    <script type="module" src="js/hub-boot.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <canvas id="fx-canvas" aria-hidden="true"></canvas>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="skip" href="#deliverables">Skip to the deliverables</a>
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Consortium <b>Hub</b></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#deliverables">Deliverables</a>
+        <a href="#sites">Connected sites</a>
+        <a href="#assistant">Ask the Hub</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow reveal">Open Agentic Web · HANDRAIL</p>
+        <h1 id="hero-title" class="reveal">Know what your consortium <span class="grad">still needs.</span></h1>
+        <p id="hero-sub" class="reveal">Track witnessed assay results across partner labs, and ask a partner's notebook how to provide them. You get a link that opens the guided walkthrough there.</p>
+        <p id="demo-note" class="note reveal">Demo data: synthetic, made up for this demo. No real labs or results. Sites you add are remembered by address only.</p>
+      </section>
+      <section id="deliverables" aria-labelledby="del-heading">
+        <h2 id="del-heading">Deliverables</h2>
+        <div id="deliverable-list" class="cards"></div>
+      </section>
+      <section id="sites" class="sites" aria-labelledby="sites-heading">
+        <h2 id="sites-heading">Connected sites</h2>
+        <p>The Hub reads each site's public files to see what it can help with. Nothing is sent to a site until you ask it something and agree on a card.</p>
+        <p id="site-summary" class="meta" role="status">No site is connected yet.</p>
+        <div id="site-list" class="site-list"></div>
+        <form id="site-form" class="site-add" aria-label="Add a site">
+          <label for="site-input">Add a site by its address</label>
+          <div class="site-add-row"><input id="site-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://labtrack.example"><button type="submit" class="btn small primary">Connect</button></div>
+          <p id="site-message" class="meta" role="status"></p>
+        </form>
+        <form id="ask-form" class="ask-form" aria-label="Ask a connected site">
+          <label for="ask-text">Ask a connected site how to do something</label>
+          <div class="site-add-row"><input id="ask-text" type="text" autocomplete="off" maxlength="200" placeholder="How do I create a notebook?"><button id="ask-go" type="submit" class="btn small primary">Ask</button></div>
+          <p class="meta">No AI model is used here: the site matches your words against its own published procedures.</p>
+        </form>
+        <div id="ask-out" class="ask-out" role="status" aria-live="polite"></div>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the Hub</h2>
+        <p>Ask what the consortium still needs.</p>
+        <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+      <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+    </main>
+    <footer>
+      <p>Consortium Hub · a HANDRAIL demo for the Open Agentic Web Challenge · Apache-2.0 · all data is synthetic</p>
+    </footer>
+  </body>
+</html>

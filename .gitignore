@@ -1,0 +1,16 @@
+node_modules/
+_reference/
+*.log
+.DS_Store
+Thumbs.db
+tests/e2e/out/
+docs/gate-reports/*.tmp
+# The author's private working notes. Not part of the public repo.
+PROGRESS.md
+owner/
+# Local-only model testing. Never shared.
+.env
+.env.*
+!.env.example
+.devllm/
+tests/llm/out/

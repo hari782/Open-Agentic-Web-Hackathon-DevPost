@@ -1,0 +1,7 @@
+{
+  "_comment": "Rendered by tools/build.mjs from partners.json.tpl. The partner sites this Hub is built to work with. Visitors can add more by typing an address.",
+  "partners": [
+    { "key": "benchwise", "name": "Benchwise", "origin": "http://127.0.0.1:8080" },
+    { "key": "labtrack", "name": "LabTrack", "origin": "http://[::1]:8082" }
+  ]
+}

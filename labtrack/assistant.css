@@ -1,0 +1,42 @@
+/* The assistant panel. The runtime draws its own text for a light panel, so the colours below
+   keep every line above 4.5:1, and the page itself is light too, so nothing sits on a dark panel. */
+.assistant { margin-top: 36px; }
+#agent-app {
+  --ns-font: system-ui, sans-serif;
+  --ns-bg: #ffffff;
+  --ns-fg: #1d2a30;
+  --ns-primary: #1f4e5f;
+  --ns-accent: #1f4e5f;
+  --ns-border: #cfc8b6;
+  --ns-panelbg: #ffffff;
+  --ns-msgbg: #eef3f4;
+  --ns-muted: #4d5b62;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: #fff;
+}
+.assistant-note { color: var(--muted); font: 0.9rem system-ui, sans-serif; }
+.assistant-tools { display: grid; gap: 12px; margin: 12px 0; padding: 0 8px; }
+.assistant-settings { background: #fff; color: #1d2a30; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.assistant-settings summary { cursor: pointer; color: #1d2a30; font-weight: 600; }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 560px; }
+#agent-app input[type="checkbox"], #agent-app input[type="radio"] { width: auto; }
+#agent-app [data-ns-slot="header"] { background: #ffffff; color: #1d2a30; border-radius: 10px 10px 0 0; padding: 4px 6px; }
+#agent-app [data-ns-slot="header"] * { color: inherit; }
+#agent-app [data-ns-slot="header"] .ns-pill, #agent-app [data-ns-slot="header"] button { color: revert-layer; }
+#agent-app .ns-settings-body label { margin: 4px 0; font-weight: 400; }
+#agent-app button { margin: 0; }
+#agent-app .ns-consent { background: #fffbeb; }
+#agent-app .ns-msgs:has(.ns-consent-actions) > .ns-turn-status { display: none; }
+#agent-app .ns-msg { overflow-wrap: break-word; }
+#agent-app .ns-consent-actions { flex-wrap: wrap; }
+body > dialog h2 { margin: 0 0 12px; }
+body > dialog button { margin-right: 8px; }
+.assistant-review { max-width: 640px; width: 85%; max-height: 85vh; overflow: auto; border: 1px solid #888; border-radius: 12px; padding: 24px; background: #fff; color: #1d2a30; }
+.assistant-review button { background: #1f4e5f; color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+.assistant-review .assistant-decline { background: transparent; color: inherit; border: 1px solid currentColor; }
+@media (max-width: 760px) {
+  .top { gap: 8px; }
+  .page { padding-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

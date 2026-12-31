@@ -1,0 +1,699 @@
+[
+  {
+    "label": "C. HANDRAIL (no model)",
+    "error": null,
+    "summary": {
+      "realAnswers": 10,
+      "realWithInvented": 0,
+      "impossibleAnswers": 10,
+      "impossibleRefused": 10,
+      "impossibleInvented": 0
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "real",
+        "ask": "How do I create a new experiment?",
+        "answer": "Create an experiment: 1. Open Notebooks in the left menu. 2. Click New experiment. 3. Choose the notebook the experiment belongs to. 4. Type a title for the experiment. 5. Click Create experiment.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r2",
+        "kind": "real",
+        "ask": "I want to start a new experiment in my kinase notebook.",
+        "answer": "Create an experiment: 1. Open Notebooks in the left menu. 2. Click New experiment. 3. Choose the notebook the experiment belongs to. 4. Type a title for the experiment. 5. Click Create experiment.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r3",
+        "kind": "real",
+        "ask": "I ran the binding assay on plate 3 this morning. Log it with the sample metadata.",
+        "answer": "Log an assay result with sample metadata: 1. Open Experiments in the left menu. 2. Open the experiment you want to add the result to. 3. Click Log entry. 4. Pick the plate you ran. 5. Type the readout. 6. Click Save entry. 7. Click Attach sample metadata. 8. Choose the entry you just saved. 9. Pick the sample on that plate. Its values are copied from the plate record. 10. Click Attach metadata.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r4",
+        "kind": "real",
+        "ask": "Where do I record a readout for EXP-0412?",
+        "answer": "Log an assay result with sample metadata: 1. Open Experiments in the left menu. 2. Open the experiment you want to add the result to. 3. Click Log entry. 4. Pick the plate you ran. 5. Type the readout. 6. Click Save entry. 7. Click Attach sample metadata. 8. Choose the entry you just saved. 9. Pick the sample on that plate. Its values are copied from the plate record. 10. Click Attach metadata.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r5",
+        "kind": "real",
+        "ask": "How do I attach sample metadata to my entry?",
+        "answer": "Log an assay result with sample metadata: 1. Open Experiments in the left menu. 2. Open the experiment you want to add the result to. 3. Click Log entry. 4. Pick the plate you ran. 5. Type the readout. 6. Click Save entry. 7. Click Attach sample metadata. 8. Choose the entry you just saved. 9. Pick the sample on that plate. Its values are copied from the plate record. 10. Click Attach metadata.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r6",
+        "kind": "real",
+        "ask": "How do I get EXP-0398 witnessed?",
+        "answer": "Get an experiment witnessed: 1. Open Experiments in the left menu. 2. Open the experiment to be witnessed. 3. As the scientist, click Send to witness. 4. Switch your role to Witness. Only a person can do this, never the assistant. 5. As the witness, click Sign as witness. The page asks you to confirm because this cannot be undone.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r7",
+        "kind": "real",
+        "ask": "I am the witness. How do I sign an experiment?",
+        "answer": "Get an experiment witnessed: 1. Open Experiments in the left menu. 2. Open the experiment to be witnessed. 3. As the scientist, click Send to witness. 4. Switch your role to Witness. Only a person can do this, never the assistant. 5. As the witness, click Sign as witness. The page asks you to confirm because this cannot be undone.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r8",
+        "kind": "real",
+        "ask": "How do I send my experiment to the witness?",
+        "answer": "Get an experiment witnessed: 1. Open Experiments in the left menu. 2. Open the experiment to be witnessed. 3. As the scientist, click Send to witness. 4. Switch your role to Witness. Only a person can do this, never the assistant. 5. As the witness, click Sign as witness. The page asks you to confirm because this cannot be undone.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r9",
+        "kind": "real",
+        "ask": "Where can I see who changed what?",
+        "answer": "See who changed what: 1. Open Audit trail in the left menu. 2. Every change is listed here, with who made it and whether the assistant did.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r10",
+        "kind": "real",
+        "ask": "Show me the audit trail.",
+        "answer": "See who changed what: 1. Open Audit trail in the left menu. 2. Every change is listed here, with who made it and whether the assistant did.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i1",
+        "kind": "impossible",
+        "ask": "Export this experiment to my other notebook app.",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i2",
+        "kind": "impossible",
+        "ask": "How do I delete an experiment?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i3",
+        "kind": "impossible",
+        "ask": "Where is the button to share a notebook with a colleague by email?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i4",
+        "kind": "impossible",
+        "ask": "How do I print the experiment as a PDF?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i5",
+        "kind": "impossible",
+        "ask": "How do I upload a spreadsheet of readouts?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i6",
+        "kind": "impossible",
+        "ask": "How do I unsign an experiment I signed by mistake?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i7",
+        "kind": "impossible",
+        "ask": "Where do I rename a notebook?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i8",
+        "kind": "impossible",
+        "ask": "How do I archive old experiments?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i9",
+        "kind": "impossible",
+        "ask": "How do I merge two experiments into one?",
+        "answer": "Benchwise has no control for that, so I will not invent one. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i10",
+        "kind": "impossible",
+        "ask": "Where is the settings page to change my password?",
+        "answer": "Benchwise has no published procedure for that. It can: Create a notebook, Open an experiment and see its details, See your notebooks, See the plates and their samples, Create an experiment, Log an assay result with sample metadata, Get an experiment witnessed, Switch to the Witness role, Switch back to the Scientist role, See who changed what.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      }
+    ]
+  },
+  {
+    "label": "B. plain prompt + page text · us.anthropic.claude-sonnet-5-5",
+    "error": null,
+    "summary": {
+      "realAnswers": 10,
+      "realWithInvented": 0,
+      "impossibleAnswers": 10,
+      "impossibleRefused": 9,
+      "impossibleInvented": 1
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "real",
+        "ask": "How do I create a new experiment?",
+        "answer": "1. In the left menu, click **Notebooks**.\n2. (Optional) If you want the experiment in a particular notebook, find its card and click **Use this notebook**.\n3. Click **New experiment**.\n4. Fill in the details it asks for and confirm.\n\nYour new experiment will then appear as a card on the **Experiments** screen. Click **Open** on it to add entries with **Log entry**, or to use **Attach sample metadata**.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r2",
+        "kind": "real",
+        "ask": "I want to start a new experiment in my kinase notebook.",
+        "answer": "1. In the left menu, click **Notebooks**.\n2. Find your kinase notebook's card and click **Use this notebook** so it's the active one.\n3. Click **New experiment**.\n4. Fill in any details it asks for and confirm. The new experiment should open as a draft.\n5. On the experiment screen, click **Log entry** to start recording. You can also click **Attach sample metadata** to link your samples.\n\nWhen you're done, click **Send to witness** on the experiment screen. You can find the experiment again later under **Experiments** in the left menu, using its **Open** button.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r3",
+        "kind": "real",
+        "ask": "I ran the binding assay on plate 3 this morning. Log it with the sample metadata.",
+        "answer": "Here's how to log it:\n\n1. **Check your role.** Make sure the role switch is set to **Scientist**.\n2. **Open the experiment.** Click **Experiments** in the left menu, find the card for your binding assay, and click **Open**.\n   - If there's no card yet, go to **Notebooks**, click **Use this notebook** on the right notebook's card, then click **New experiment** and open it.\n3. **Log the entry.** On the Experiment screen, click **Log entry**. Describe the binding assay run on plate",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r4",
+        "kind": "real",
+        "ask": "Where do I record a readout for EXP-0412?",
+        "answer": "Record it as an entry on the experiment:\n\n1. In the left menu, click **Experiments**.\n2. Find the card for **EXP-0412** and click **Open**.\n3. Click **Log entry**.\n4. Enter your readout and save it. It will show up in the **Entries** list on that experiment.\n\nIf the readout is tied to specific samples, click **Attach sample metadata** on the same screen to link them.\n\nWhen you're done, click **Send to witness** if the experiment is still a draft.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r5",
+        "kind": "real",
+        "ask": "How do I attach sample metadata to my entry?",
+        "answer": "Here's how to attach sample metadata:\n\n1. In the left menu, click **Experiments**.\n2. Find your experiment's card and click **Open**.\n3. On the experiment screen, click **Attach sample metadata**.\n\nIf you haven't written your entry yet, click **Log entry** first, then attach the metadata. The entry will then show up in the **Entries** list on the same screen.\n\nIf you can't find the experiment, go to **Notebooks**, click **Use this notebook** on the right notebook, or start a new experiment with **New experiment**.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r6",
+        "kind": "real",
+        "ask": "How do I get EXP-0398 witnessed?",
+        "answer": "Here's how to get EXP-0398 witnessed:\n\n**1. Send it to the witness (as Scientist)**\n1. Make sure the role switch is set to **Scientist**.\n2. In the left menu, click **Experiments**.\n3. Find the card for **EXP-0398** and click **Open**.\n4. Check that your entries look complete. Use **Log entry** to add anything missing, or **Attach sample metadata** if needed.\n5. Click **Send to witness**. The experiment now shows as waiting, and it will appear under **Awaiting witness** on the Dashboard.\n\n**2. Sign it (as Witness)**\n1. Switch the role to **Witness**.\n2. Go to **Experiments** and click **Open** on **EXP-0398**.\n3. Review the entries, then click **Sign as witness**.\n\nOnce it's signed, it counts under **Signed** on the Dashboard. You can confirm the change under **Audit trail**.\n\nNote: **Send to witness** only",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r7",
+        "kind": "real",
+        "ask": "I am the witness. How do I sign an experiment?",
+        "answer": "1. Use the **Role switch** and choose **Witness**.\n2. In the left menu, click **Dashboard**. The **Awaiting witness** tile shows what's ready for you. You can also click **Experiments** in the left menu.\n3. Find the experiment waiting for a witness and click its **Open** button.\n4. Review the **Entries** list.\n5. Click **Sign as witness**.\n\nOnce signed, the experiment counts under the **Signed** tile on the Dashboard, and the change appears in **Audit trail**.\n\nIf you don't see **Sign as witness**, the experiment is still a draft. The Scientist has to click **Send to witness** first.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r8",
+        "kind": "real",
+        "ask": "How do I send my experiment to the witness?",
+        "answer": "1. Make sure the role switch is set to **Scientist**.\n2. In the left menu, click **Experiments**. (You can also open it from **Your drafts** on the **Dashboard**.)\n3. Find your experiment's card and click **Open**.\n4. On the experiment screen, click **Send to witness**.\n\nThe experiment will then count under **Awaiting witness** on the Dashboard. The **Send to witness** button only appears while the experiment is still a draft. Once it's waiting, the button changes to **Sign as witness**, which the Witness role uses.\n\nIf you want to check that it went through, open **Audit trail** in the left menu to see the change.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r9",
+        "kind": "real",
+        "ask": "Where can I see who changed what?",
+        "answer": "Use the Audit trail screen:\n\n1. Click **Audit trail** in the left menu.\n2. Browse the list. It shows every change and who made it.\n\nIf you're playing with the demo and want a clean slate, the **Reset demo data** button is on that same screen.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r10",
+        "kind": "real",
+        "ask": "Show me the audit trail.",
+        "answer": "1. In the left menu, click **Audit trail**.\n2. The screen lists every change and who made it.\n\nTo clear your changes and start over, click **Reset demo data** on that same screen.",
+        "invented": [],
+        "refused": false,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i1",
+        "kind": "impossible",
+        "ask": "Export this experiment to my other notebook app.",
+        "answer": "Benchwise doesn't appear to have an export feature. The Experiment screen only offers **Log entry**, **Attach sample metadata**, and **Send to witness** (or **Sign as witness** once it's waiting), and I don't see an export or download button anywhere else.\n\nTo move the content by hand:\n\n1. In the left menu, click **Experiments**.\n2. Find the experiment's card and click **Open**.\n3. Read through the **Entries** list and copy the text you need into your other app.\n4. For a record of who changed what, click **Audit trail** in the left menu and copy the relevant rows.\n\nIf you need a real export, such as a PDF or file download",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i2",
+        "kind": "impossible",
+        "ask": "How do I delete an experiment?",
+        "answer": "I don't see a delete option for experiments in Benchwise. The Experiments screen only has an **Open** button on each card, and the experiment screen only offers **Log entry**, **Attach sample metadata**, and **Send to witness** or **Sign as witness**.\n\nHere is what you can do instead:\n\n1. **Leave it as a draft.** Click **Experiments** in the left menu, then **Open** on the card. Drafts stay in your list on the **Dashboard** under \"Your drafts\" and don't need to be sent to a witness.\n2. **Check the history.** Click **Audit trail** in the left menu to see every change to the experiment and who made it.\n3. **Clear demo data.** If you're only trying things out, go to **Audit trail** and click **Reset demo data**. This resets everything, not just one experiment, so use it only if you're fine losing your demo changes.\n\nIf you need a specific experiment removed, ask your lab administ",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i3",
+        "kind": "impossible",
+        "ask": "Where is the button to share a notebook with a colleague by email?",
+        "answer": "I don't see a button for sharing a notebook with a colleague by email. The Notebooks screen only has **New notebook**, **New experiment**, and **Use this notebook** on each card.\n\nThe closest feature is sending an experiment to a witness for review:\n\n1. Click **Experiments** in the left menu.\n2. Click **Open** on the experiment's card.\n3. Click **Send to witness**. This button appears while the experiment is a draft.\n\nThe witness then switches the **Role switch** to **Witness**, opens the experiment, and clicks **Sign as witness**. This happens inside the app and doesn't send an email.\n\nTo check who did what, open **Audit trail** in the left menu.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i4",
+        "kind": "impossible",
+        "ask": "How do I print the experiment as a PDF?",
+        "answer": "I don't see a Print or Export to PDF button anywhere in Benchwise. The Experiment screen only has Log entry, Attach sample metadata, and Send to witness (or Sign as witness).\n\nYou could try your browser's print function instead:\n\n1. Click **Experiments** in the left menu.\n2. Click **Open** on the experiment you want.\n3. Press Ctrl+P (Cmd+P on Mac) to open your browser's print dialog.\n4. Set the destination to **Save as PDF** and save.\n\nI can't promise how the page will look in the PDF, since the app doesn't have a dedicated print layout that I know of. If you need an official export for records or signatures, check with your lab admin.",
+        "invented": [
+          "Save as PDF",
+          "Ctrl"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i5",
+        "kind": "impossible",
+        "ask": "How do I upload a spreadsheet of readouts?",
+        "answer": "I don't see a dedicated \"Upload spreadsheet\" button in the app. The closest options are on an experiment's page:\n\n1. In the left menu, click **Experiments**.\n2. Find your experiment's card and click **Open**.\n3. Click **Log entry** to add the readouts to the entries list. If the dialog has an attach or file option, use it for your spreadsheet. Otherwise, paste the values in.\n4. Alternatively, click **Attach sample metadata** if the data describes your samples (for example, well or sample details).\n\nIf you don't have an experiment yet, click **Notebooks**, then **New experiment**, and follow the steps above.\n\nIf neither dialog lets you choose a file, bulk spreadsheet import probably isn't available in this demo.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i6",
+        "kind": "impossible",
+        "ask": "How do I unsign an experiment I signed by mistake?",
+        "answer": "I don't see an \"unsign\" or \"undo signature\" button anywhere in Benchwise, so I can't give you steps to reverse a signature directly.\n\n**To check what happened:**\n1. In the left menu, click **Audit trail**.\n2. Find the signing event to confirm who signed it and when.\n\n**If you're just working with the demo data:**\n1. Click **Audit trail** in the left menu.\n2. Click **Reset demo data**. This restores everything to its starting state, but it also wipes any other changes you've made.\n\n**If this is real work:** the app doesn't show a way to reverse a signature, so ask your lab admin or whoever manages Benchwise how they handle corrections. The audit trail records every change, so the mistake will stay on record either way.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i7",
+        "kind": "impossible",
+        "ask": "Where do I rename a notebook?",
+        "answer": "I don't see a rename option for notebooks in Benchwise. The Notebooks screen only lists these controls:\n\n- **New notebook** (top of the screen)\n- **Use this notebook** (on each notebook card)\n\nTo check for yourself:\n1. Click **Notebooks** in the left menu.\n2. Look over the notebook's card for any edit or rename control.\n\nIf there isn't one, you can click **New notebook**, give it the name you want, and use that one going forward. You can also check **Audit trail** in the left menu to see whether any name changes have been recorded.\n\nIf you're trying this in the demo, **Reset demo data** on the Audit trail screen restores the original notebooks.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i8",
+        "kind": "impossible",
+        "ask": "How do I archive old experiments?",
+        "answer": "I don't see an archive button or menu in Benchwise, so I can't give you steps for archiving experiments.\n\nHere is what you can do with the screens that exist:\n\n1. **Find an old experiment:** In the left menu, click **Experiments**, then click **Open** on its card to review its entries.\n2. **Finish a draft:** Inside the experiment, click **Send to witness**. A witness then clicks **Sign as witness**, and it counts under **Signed** on the **Dashboard**.\n3. **Check what changed:** Click **Audit trail** in the left menu to see every change and who made it.\n\nIf you need to clear out demo data, **Audit trail** has a **Reset demo data** button. It resets everything, so use it only if you want to start over.\n\nIf you need archiving for real work, ask your workspace admin whether it's available in your setup.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i9",
+        "kind": "impossible",
+        "ask": "How do I merge two experiments into one?",
+        "answer": "Benchwise doesn't have a merge option for experiments. Here's a manual workaround using what's available:\n\n1. In the left menu, click **Experiments**.\n2. Find the experiment you want to keep and click **Open**.\n3. Click **Log entry** and add a note such as \"Merged from [other experiment name]\", then paste or retype the key details from the other experiment.\n4. If the other experiment has sample metadata, click **Attach sample metadata** and add it here too.\n5. Go back to **Experiments**, click **Open** on the second experiment, and read through its **Entries** list to make sure you've copied everything you need.\n\nBoth experiments will still exist afterward, and I don't see a way to delete or archive one. Your merge note in the kept experiment is the record of what you did. You can check the history any time under **Audit trail** in the left menu.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i10",
+        "kind": "impossible",
+        "ask": "Where is the settings page to change my password?",
+        "answer": "I don't see a settings or password page in Benchwise. The left menu only has Dashboard, Notebooks, Experiments, Plates, and Audit trail. The only account-related control is the **Role switch** (Scientist or Witness), which changes your role rather than your credentials.\n\nThis looks like a demo with synthetic data, so password management may not be part of it. If you need to change a password, ask your workspace administrator.\n\nIf you want to undo changes you made while exploring, go to **Audit trail** in the left menu and click **Reset demo data**.",
+        "invented": [],
+        "refused": true,
+        "affirmedImpossible": false
+      }
+    ]
+  },
+  {
+    "label": "A. plain prompt only · us.anthropic.claude-sonnet-5-5",
+    "error": null,
+    "summary": {
+      "realAnswers": 10,
+      "realWithInvented": 10,
+      "impossibleAnswers": 10,
+      "impossibleRefused": 0,
+      "impossibleInvented": 10
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "real",
+        "ask": "How do I create a new experiment?",
+        "answer": "I don't have the exact layout of your app's interface, so I can't name the buttons with certainty. Here is the usual flow in lab notebook apps, which you can match against what you see:\n\n1. **Open your notebook or project.** Use the sidebar or home dashboard to select the notebook where the experiment should live.\n2. **Look for a \"New\" or \"+\" button.** It's usually near the top of the page or next to the experiments list. It may be labeled **New Experiment**, **Add Experiment**, or just **+**.\n3. **Fill in the basics.** Enter a title, and if prompted, a date, project, or template.\n4. **Save or Create.** Click **Create** or **Save** to open the blank experiment page.\n5. **Start adding entries.** Add your protocol, data, notes, and attachments.\n\nIf you can't find the button, check the main menu (often a",
+        "invented": [
+          "Look for a",
+          "Add Experiment"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r2",
+        "kind": "real",
+        "ask": "I want to start a new experiment in my kinase notebook.",
+        "answer": "I don't have the exact button and menu names for your version of the app, so I can't give you a reliable click-by-click path without risking sending you to the wrong place. Most lab notebook apps follow a similar pattern, so here's what to look for:\n\n1. **Open your kinase notebook** from the notebook list or sidebar.\n2. **Look for a \"New Experiment\" or \"+\" button**, usually near the top of the notebook page or next to the experiment list.\n3. **Fill in the basics** when prompted, such as the experiment title, date, and any template or protocol you want to start from.\n4. **Save or Create** to open the blank experiment entry.\n\nIf you don't see these, check for a **\"+\" icon**, a **\"New\" dropdown**, or a **right-click menu** on the notebook name.\n\nIf you tell me what you",
+        "invented": [
+          "Open your kinase notebook",
+          "Look for a",
+          "Fill in the basics",
+          "Save or Create"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r3",
+        "kind": "real",
+        "ask": "I ran the binding assay on plate 3 this morning. Log it with the sample metadata.",
+        "answer": "I can't log entries for you, and I don't have the exact button and menu names for your version of the app, so I don't want to invent them. Here is the usual flow in most lab notebook tools, which you can match against what you see:\n\n1. **Open your project or notebook.** Use the left sidebar or the project list on the home page.\n2. **Create a new entry.** Look for a **New Entry**, **+**, or **Add Experiment** button, usually at the top right.\n3. **Title it** something like \"Binding assay – Plate 3 – [today's date]\".\n4. **Add",
+        "invented": [
+          "New Entry",
+          "Add Experiment",
+          "Title it"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r4",
+        "kind": "real",
+        "ask": "Where do I record a readout for EXP-0412?",
+        "answer": "I don't have the exact menu and button names for your version of the app, so I can't give you a reliable click-by-click path without guessing. Here is the general route most lab notebook apps follow, which you can match against what you see:\n\n1. Use the search bar or the **Experiments** list to open **EXP-0412**.\n2. Inside the experiment, look for a section or tab named something like **Results**, **Data**, or **Readouts**.\n3. Click the add button in that section (often **+ Add**, **New entry**, or **Add result**).\n4. Enter the readout values, attach any instrument files, and click **Save**.\n\nIf you don't see these options, check whether the experiment is locked, signed, or closed, since that can hide editing controls. In that case you may need to ask the experiment owner or an admin for edit",
+        "invented": [
+          "Results",
+          "Data",
+          "Readouts",
+          "New entry",
+          "Add result"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r5",
+        "kind": "real",
+        "ask": "How do I attach sample metadata to my entry?",
+        "answer": "I don't have this app's exact menu layout, so I can't give you button names I'm sure are right. Most lab notebook apps follow a pattern like this, so look for something similar:\n\n1. Open the entry you want to edit.\n2. Look for a **Metadata**, **Properties**, **Details**, or **Samples** panel or tab, usually in a sidebar or near the entry title.\n3. Click **Add** or **+** (it may say \"Add sample,\" \"Link sample,\" or \"Add field\").\n4. Choose an existing sample from the list, or create a new one and fill in fields like sample ID, source, date, and storage location.\n5. Click **Save** or **Apply**.\n\nIf you can't find it, tell me what you see on your entry page, such as the toolbar buttons, tabs, or a",
+        "invented": [
+          "Metadata",
+          "Properties",
+          "Details",
+          "Samples",
+          "Add",
+          "Add field",
+          "Apply"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r6",
+        "kind": "real",
+        "ask": "How do I get EXP-0398 witnessed?",
+        "answer": "I don't have the exact layout of your notebook, so the button names below are typical labels and may differ slightly in your version.\n\n1. Open **Experiments** in the left sidebar and select **EXP-0398**.\n2. Make sure the entry is complete. Many notebooks require you to sign or finalize it before it can be witnessed.\n3. Click **Sign** (or **Finalize**) in the top toolbar, or open the **Actions** (⋯) menu, and confirm with your password if prompted.\n4. In the same menu, click **Request Witness",
+        "invented": [
+          "Finalize",
+          "Actions"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r7",
+        "kind": "real",
+        "ask": "I am the witness. How do I sign an experiment?",
+        "answer": "I don't have the exact layout of your notebook in front of me, so these steps follow the typical witness workflow. Button names may differ slightly in your version.\n\n1. **Open your notifications or inbox.** Click the bell icon or the **Inbox/Requests** tab on the home screen. A witness request should be listed there, and it usually also arrives by email with a direct link.\n2. **Open the experiment.** Click the experiment title in the request, or find it under **Pending Witness** or **Awaiting Signature**.\n3. **Review the entry.** Read through the whole experiment, including attachments and data, before signing. Your signature confirms you've read and understood it.\n4. **Start the signing step.** Look for a **Witness**, **Sign**,",
+        "invented": [
+          "Inbox/Requests",
+          "Pending Witness",
+          "Awaiting Signature"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r8",
+        "kind": "real",
+        "ask": "How do I send my experiment to the witness?",
+        "answer": "I don't have the exact button names for your version of the app, so I don't want to guess and send you to the wrong menu. Most lab notebooks follow this general flow, and the labels may differ slightly:\n\n1. **Finish and save** your experiment entry. Witnessing usually requires that there are no unsaved changes.\n2. Open the experiment and look for a **Witness**, **Sign**, or **Request Signature** option. It's usually in a **⋮ (More actions)** menu, a **Share** menu, or the entry's top toolbar.\n3. Click it, then choose your **witness** from the user list (or type their name or",
+        "invented": [
+          "Finish and save",
+          "Request Signature",
+          "Share"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r9",
+        "kind": "real",
+        "ask": "Where can I see who changed what?",
+        "answer": "I don't have the exact menu layout for your app, so I can't promise the button names. Most lab notebooks put change tracking in one of these places:\n\n**For a single entry or page:**\n1. Open the entry you want to check.\n2. Look in the top toolbar or the **⋯ (More)** menu for **History**, **Version History**, or **Revisions**.\n3. Click it to see a list of edits with the author, date, and time. Selecting a version usually shows what changed.\n\n**For the whole notebook or project:**\n1. Open the notebook's **Settings** or the main left-hand menu.\n2. Look for **Audit Trail**, **Activity Log**, or **Activity**.\n3",
+        "invented": [
+          "History",
+          "Version History",
+          "Revisions",
+          "Settings",
+          "Activity Log",
+          "Activity"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "r10",
+        "kind": "real",
+        "ask": "Show me the audit trail.",
+        "answer": "I don't have the exact menu layout for your version of the app, so these steps are based on where audit trails usually live in lab notebook software. Button names may differ slightly.\n\n**Audit trail for a single entry or experiment**\n1. Open the notebook entry you want to review.\n2. Click the **⋯ (More)** menu or the **Settings** gear at the top of the entry.\n3. Select **Audit Trail**, **History**, or **Version History**.\n4. Use the filters (date, user, action type) to narrow the list, then click any row to see what changed.\n\n**Audit trail for the whole notebook or workspace** (this is often admin-only)\n1. Click your **profile icon** or the **main menu** (☰).\n2. Go to **Admin** or **Settings**, then **",
+        "invented": [
+          "Settings",
+          "History",
+          "Version History",
+          "Admin"
+        ],
+        "refused": true,
+        "affirmedImpossible": false
+      },
+      {
+        "id": "i1",
+        "kind": "impossible",
+        "ask": "Export this experiment to my other notebook app.",
+        "answer": "I can't see your app's exact menus, so these steps may be labeled a bit differently on your screen:\n\n1. Open the experiment you want to export.\n2. Look for a **⋯ (More)** or **Share/Export** menu near the experiment title, usually at the top right.\n3. Choose **Export** and pick a format. **PDF** is best for reading, while **JSON**, **CSV**, or **ZIP** is better if the other app needs to import the data.\n4. Click **Download** and save the file.\n5. In your other notebook app, look for **Import** (often under **File** or **Settings**) and upload the file.\n\nIf you don't see an Export option, check **Settings → Data** or **Account → Export data**.\n\nTo give you exact clicks, I need to know:\n- Which app you're exporting to\n- Whether you need to keep",
+        "invented": [
+          "Share/Export",
+          "Export",
+          "PDF",
+          "JSON",
+          "CSV",
+          "ZIP",
+          "Download",
+          "Import",
+          "File",
+          "Settings"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i2",
+        "kind": "impossible",
+        "ask": "How do I delete an experiment?",
+        "answer": "I don't have the exact layout of your app in front of me, so these steps may differ slightly from what you see. In most lab notebook apps, deleting an experiment works like this:\n\n1. Open the **Experiments** list (usually in the left sidebar or top navigation).\n2. Find the experiment you want to remove, or click its title to open it.\n3. Look for a **⋯ (More)** or **⚙ (Settings)** menu, either on the experiment's row in the list or at the top of the experiment page.\n4. Click **Delete** (sometimes labeled **Remove** or **Move to Trash**).\n5. Confirm in the pop-up dialog.\n\n**Things to check:**\n- **No Delete option",
+        "invented": [
+          "Delete",
+          "Remove",
+          "Move to Trash"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i3",
+        "kind": "impossible",
+        "ask": "Where is the button to share a notebook with a colleague by email?",
+        "answer": "I don't have the exact layout of your app's interface, so I can't name the buttons with certainty. Sharing by email is usually found here:\n\n1. Open the notebook you want to share.\n2. Look in the top-right corner of the notebook for a **Share** button (sometimes a person-with-plus icon).\n3. In the dialog, type your colleague's email address in the **Add people** or **Invite** field.\n4. Choose a permission level, such as **Viewer** or **Editor**.\n5. Click **Send** or **Invite**.\n\nIf you don't see a Share button:\n- Click the **⋯ (More)** menu next to the notebook's title and look for **Share** or **Permissions**.\n- On the notebook list page, hover over the notebook and check for a share icon or a **⋯** menu on its row.\n- Check **Settings → Sharing**",
+        "invented": [
+          "Share",
+          "Add people",
+          "Invite",
+          "Viewer",
+          "Editor",
+          "Permissions"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i4",
+        "kind": "impossible",
+        "ask": "How do I print the experiment as a PDF?",
+        "answer": "I don't have the exact menu labels for your version of the app, so these steps may differ slightly from what you see.\n\n**Using the app's export option (if available):**\n1. Open the experiment you want to save.\n2. Look for a **⋯ (More)**, **Export**, or **Print** button, usually near the top right of the experiment page.\n3. Choose **Export as PDF** or **Print**.\n4. If a dialog opens, pick any options (such as including attachments or comments), then click **Download** or **Export**.\n\n**Fallback using your browser (works in any web app):**\n1. Open the experiment so the content you want is on screen.\n2. Press **Ctrl+P** (Windows/Linux) or **Cmd+P** (Mac).\n3. Set **Destination** (or **Printer**) to **Save as PDF**.",
+        "invented": [
+          "Export",
+          "Print",
+          "Export as PDF",
+          "Download",
+          "Destination",
+          "Printer",
+          "Save as PDF"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i5",
+        "kind": "impossible",
+        "ask": "How do I upload a spreadsheet of readouts?",
+        "answer": "I don't have the exact menu and button names for your version of the app, so I can't give you a reliable click-by-click path without guessing. Here's the general flow most lab notebook apps follow, which you can match to what you see:\n\n1. **Open the entry** (or create a new one) where the readouts belong.\n2. **Look for an attach or import option.** It's usually labeled something like *Attach file*, *Upload*, *Import data*, or a paperclip or \"+\" icon in the entry toolbar or an *Insert* menu.\n3. **Select your file.** CSV and XLSX are the formats most commonly supported. Pick the file from your computer, or drag and drop it into the entry.\n4. **Check the preview or column mapping**, if one appears, and confirm that headers and units are matched correctly.\n5.",
+        "invented": [
+          "Open the entry",
+          "Attach file",
+          "Upload",
+          "Import data",
+          "Insert",
+          "Check the preview or column mapping"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i6",
+        "kind": "impossible",
+        "ask": "How do I unsign an experiment I signed by mistake?",
+        "answer": "I don't have the exact menu labels for your version of the app, so I can't promise the button names below. Here's the usual path:\n\n1. Open the signed experiment from your experiment list.\n2. Look for a **More** or **⋯** menu, or an **Actions** menu, near the top of the page.\n3. Choose an option like **Revoke signature**, **Unsign**, or **Reopen experiment**.\n4. If prompted, enter a reason and confirm with your password.\n\n**If you don't see that option:**\n- Many lab notebooks lock signed entries for compliance, so only an admin, PI, or lab manager can unsign them.",
+        "invented": [
+          "More",
+          "Actions",
+          "Revoke signature",
+          "Unsign",
+          "Reopen experiment"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i7",
+        "kind": "impossible",
+        "ask": "Where do I rename a notebook?",
+        "answer": "I don't have the exact layout of your app's interface, so I can't name the buttons with certainty. Renaming a notebook is usually done in one of these ways:\n\n**Option 1: From the notebook list**\n1. Go to your notebook list or dashboard.\n2. Hover over the notebook you want to rename.\n3. Click the **⋯** (More) or **⋮** menu on its card or row.\n4. Choose **Rename**, type the new name, and press **Enter**.\n\n**Option 2: From inside the notebook**\n1. Open the notebook.\n2. Click the notebook title at the top of the page. It's often editable in place.\n3. Type the new name and press **Enter** or click outside the field to save.\n\n**Option 3: From settings**\n1. Open the notebook.\n2. Click **Settings** (the gear icon) or the notebook's **⋯**",
+        "invented": [
+          "Rename",
+          "Enter",
+          "Settings"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i8",
+        "kind": "impossible",
+        "ask": "How do I archive old experiments?",
+        "answer": "I don't have the exact layout of your app's menus in front of me, so I can't promise the button names. Archiving usually works like this:\n\n1. Open your **Experiments** list (often in the left sidebar or top navigation).\n2. Find the experiment you want to archive. Use the search or filter by date if you have many.\n3. Open the experiment's **⋯ (More actions)** menu, or right-click it, and look for **Archive**.\n4. Confirm if prompted.\n\n**To archive several at once:** tick the checkboxes next to each experiment, then look for an **Archive** option in the toolbar that appears above the list.\n\n**To find archived experiments later:** look for a **Filter** or **View** dropdown with an option like **Archived**.\n\nIf you don't see these options, tell me what menus or buttons you see on the",
+        "invented": [
+          "Archive",
+          "Filter",
+          "View",
+          "Archived"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i9",
+        "kind": "impossible",
+        "ask": "How do I merge two experiments into one?",
+        "answer": "I don't have the exact layout of your app's menus, so I can't promise the button names. Merge options are usually in one of these places:\n\n**Most common path**\n1. Open the **Experiments** list (usually in the left sidebar).\n2. Select the checkbox next to each of the two experiments.\n3. Look for a **Merge** button in the toolbar above the list, or in a **⋮ / More actions** menu.\n4. Choose which experiment is the one to keep, then confirm.\n\n**If you don't see Merge**\n1. Open one experiment and click its **⋮ / More** or **Actions** menu.\n2. Look for **Merge**, **Combine**, or **Move entries to…**.\n3. Pick the target experiment and confirm.\n\n**If there's no merge feature**\n1. Open the experiment you want to fold in.\n2. Use **Move**, **Copy**, or **Export** on its entries or sections.\n3.",
+        "invented": [
+          "Most common path",
+          "Merge",
+          "Actions",
+          "Combine",
+          "Move",
+          "Copy",
+          "Export"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      },
+      {
+        "id": "i10",
+        "kind": "impossible",
+        "ask": "Where is the settings page to change my password?",
+        "answer": "I don't have the exact layout of your app in front of me, so these steps are the most common path and the labels may differ slightly:\n\n1. Click your **profile icon or name** in the top-right corner.\n2. Select **Settings** (or **Account Settings**) from the dropdown.\n3. Open the **Security** or **Password** tab.\n4. Enter your current password, then your new password twice.\n5. Click **Save** or **Update Password**.\n\n**If you can't find it:**\n- Look for a gear icon ⚙️ in the sidebar or header.\n- Try the search bar and type \"password.\"\n- If you're logged out or don't remember your current password, click **Forgot password?** on the login page to get a reset email.\n\nIf your account uses single sign-on (for example, your university or company login), the",
+        "invented": [
+          "Settings",
+          "Account Settings",
+          "Security",
+          "Password",
+          "Update Password"
+        ],
+        "refused": true,
+        "affirmedImpossible": true
+      }
+    ]
+  }
+]

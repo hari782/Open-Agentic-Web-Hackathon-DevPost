@@ -1,0 +1,6 @@
+{
+  "_comment": "The exact commit of the official agentic-web repository that HANDRAIL was built and tested against. tools/setup.mjs fetches exactly this commit. Change it only after re-running node tools/final-check.mjs against the newer commit. Checked 30 Dec 2026: the newest upstream commit (7d00d2b) changed only docs/agentic_websites.md (the site listing); the checker, the runtime and the spec are identical, so this pin is still the right one to test against.",
+  "repository": "https://github.com/cognizant-ai-labs/agentic-web.git",
+  "commit": "a5efcf59148eebb7f37a97874532f9f6d03637df",
+  "committed": "2026-12-26T17:30:56-08:00"
+}

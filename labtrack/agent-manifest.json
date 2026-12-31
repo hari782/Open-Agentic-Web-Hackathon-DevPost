@@ -1,0 +1,79 @@
+{
+  "brand": "LabTrack",
+  "networks": [
+    {
+      "name": "labtrack",
+      "front_man": "labtrack_guide",
+      "hocon": "./labtrack.network.json",
+      "description": "Ask in plain words how to do something in LabTrack, a lab management app for projects, protocols, runs and a freezer inventory. The page shows you the real control, and refuses to invent a button that is not there.",
+      "tags": [
+        "agentified-website",
+        "in-product-guidance"
+      ],
+      "sample_queries": [
+        "How do I plan a run?",
+        "Create a project called Antibody screen owned by Dr. Lee.",
+        "How do I add a sample to the freezer inventory?",
+        "Export this project to my other app."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "labtrack",
+    "front_man": "labtrack_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1f4e5f"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "labtrack",
+        "front_man": "labtrack_guide",
+        "aliases": [
+          "labtrack",
+          "labtrack_guide"
+        ],
+        "url": "labtrack"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_state",
+      "find_procedure",
+      "show_step",
+      "create_project"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "brand": "Benchwise Guide",
+  "networks": [
+    {
+      "name": "benchwise",
+      "front_man": "benchwise_guide",
+      "hocon": "./benchwise.network.json",
+      "description": "Ask in plain words how to do something in this lab notebook. The page shows you the real control, or does the safe steps for you, and refuses to invent a button that is not there.",
+      "tags": [
+        "agentified-website",
+        "in-product-guidance"
+      ],
+      "sample_queries": [
+        "How do I create a new experiment?",
+        "I ran the binding assay on plate 3 this morning. Log it with the sample metadata.",
+        "Send EXP-0412 to the witness.",
+        "Export this experiment to my other notebook app."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "benchwise",
+    "front_man": "benchwise_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#5b4bd8"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "benchwise",
+        "front_man": "benchwise_guide",
+        "aliases": [
+          "benchwise",
+          "benchwise_guide"
+        ],
+        "url": "benchwise"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_state",
+      "find_procedure",
+      "show_step",
+      "propose_plan",
+      "do_step",
+      "log_entry",
+      "request_signoff"
+    ]
+  }
+}

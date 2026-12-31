@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "site": "Benchwise",
+  "note": "Public data. Controls are named by their data-handrail mark, never by a CSS selector. A model may name a procedure id, a step number and a key. The page's gate checks every step against the live page before anything is shown.",
+  "targets": {
+    "nav_notebooks": { "label": "Notebooks (left menu)" },
+    "nav_experiments": { "label": "Experiments (left menu)" },
+    "nav_plates": { "label": "Plates (left menu)" },
+    "nav_audit": { "label": "Audit trail (left menu)" },
+    "btn_new_notebook": { "label": "New notebook button", "reveal": { "view": "notebooks" } },
+    "fld_notebook_title": { "label": "Notebook title field", "reveal": { "view": "notebooks", "panel": "new-notebook" } },
+    "fld_notebook_project": { "label": "Project field", "reveal": { "view": "notebooks", "panel": "new-notebook" } },
+    "btn_create_notebook": { "label": "Create notebook button", "reveal": { "view": "notebooks", "panel": "new-notebook" } },
+    "btn_new_experiment": { "label": "New experiment button", "reveal": { "view": "notebooks" } },
+    "fld_experiment_notebook": { "label": "Notebook field", "reveal": { "view": "notebooks", "panel": "new-experiment" } },
+    "fld_experiment_title": { "label": "Experiment title field", "reveal": { "view": "notebooks", "panel": "new-experiment" } },
+    "btn_create_experiment": { "label": "Create experiment button", "reveal": { "view": "notebooks", "panel": "new-experiment" } },
+    "btn_open_experiment": { "label": "Open button of the experiment", "keyed": true, "reveal": { "view": "experiments" } },
+    "btn_log_entry": { "label": "Log entry button", "reveal": { "view": "experiment" } },
+    "fld_entry_plate": { "label": "Plate field", "reveal": { "view": "experiment", "panel": "log-entry" } },
+    "fld_entry_readout": { "label": "Readout field", "reveal": { "view": "experiment", "panel": "log-entry" } },
+    "btn_save_entry": { "label": "Save entry button", "reveal": { "view": "experiment", "panel": "log-entry" } },
+    "btn_add_metadata": { "label": "Attach sample metadata button", "reveal": { "view": "experiment" } },
+    "fld_metadata_entry": { "label": "Entry field", "reveal": { "view": "experiment", "panel": "metadata" } },
+    "fld_metadata_sample": { "label": "Sample field", "reveal": { "view": "experiment", "panel": "metadata" } },
+    "btn_attach_metadata": { "label": "Attach metadata button", "reveal": { "view": "experiment", "panel": "metadata" } },
+    "btn_request_witness": { "label": "Send to witness button", "reveal": { "view": "experiment" } },
+    "persona_witness": { "label": "Witness role switch" },
+    "persona_scientist": { "label": "Scientist role switch" },
+    "btn_sign_off": { "label": "Sign as witness button", "reveal": { "view": "experiment" } },
+    "audit_list": { "label": "Audit trail list", "interactive": false, "reveal": { "view": "audit" } }
+  },
+  "procedures": {
+    "create_notebook": {
+      "title": "Create a notebook",
+      "summary": "Start a new notebook for a project. Experiments then live inside it.",
+      "keywords": ["create notebook", "new notebook", "make notebook", "add notebook", "start notebook", "set up notebook", "open a notebook for"],
+      "steps": [
+        { "target": "nav_notebooks", "effect": "ui", "persona": "any", "say": "Open Notebooks in the left menu." },
+        { "target": "btn_new_notebook", "effect": "ui", "persona": "any", "say": "Click New notebook." },
+        { "target": "fld_notebook_title", "effect": "ui", "persona": "any", "say": "Type a title for the notebook." },
+        { "target": "fld_notebook_project", "effect": "ui", "persona": "any", "say": "Type the project the notebook belongs to." },
+        { "target": "btn_create_notebook", "effect": "write", "persona": "any", "say": "Click Create notebook." }
+      ]
+    },
+    "open_experiment": {
+      "title": "Open an experiment and see its details",
+      "summary": "See one experiment's status, version, entries and the actions available for it.",
+      "needsKey": "which experiment, for example EXP-0412",
+      "keywords": ["experiment details", "experiment detail", "open experiment", "open an experiment", "view experiment", "see experiment", "show experiment", "find experiment", "look up experiment", "experiment status", "experiment entries", "list experiments", "see experiments", "all experiments"],
+      "steps": [
+        { "target": "nav_experiments", "effect": "ui", "persona": "any", "say": "Open Experiments in the left menu. Every experiment is listed with its status." },
+        { "target": "btn_open_experiment", "effect": "ui", "persona": "any", "say": "Click Open on the experiment you want. Its entries, status and actions appear." }
+      ]
+    },
+    "view_notebooks": {
+      "title": "See your notebooks",
+      "summary": "The Notebooks screen lists every notebook with how many experiments it holds.",
+      "keywords": ["see notebooks", "view notebooks", "show notebooks", "list notebooks", "my notebooks", "all notebooks", "open notebooks", "notebooks screen"],
+      "steps": [
+        { "target": "nav_notebooks", "effect": "ui", "persona": "any", "say": "Open Notebooks in the left menu. Each notebook is a card with its project and experiment count." }
+      ]
+    },
+    "view_plates": {
+      "title": "See the plates and their samples",
+      "summary": "Every plate with its well groups and the sample metadata (concentration, buffer, temperature).",
+      "keywords": ["show plates", "view plates", "see plates", "list plates", "plates screen", "plate layout", "plate map", "well groups", "which samples", "sample list"],
+      "steps": [
+        { "target": "nav_plates", "effect": "ui", "persona": "any", "say": "Open Plates in the left menu. Each plate lists its well groups and samples." }
+      ]
+    },
+    "create_experiment": {
+      "title": "Create an experiment",
+      "summary": "Start a new experiment inside one of your notebooks.",
+      "keywords": ["create experiment", "new experiment", "start experiment", "add experiment", "make experiment", "set up experiment"],
+      "steps": [
+        { "target": "nav_notebooks", "effect": "ui", "persona": "any", "say": "Open Notebooks in the left menu." },
+        { "target": "btn_new_experiment", "effect": "ui", "persona": "any", "say": "Click New experiment." },
+        { "target": "fld_experiment_notebook", "effect": "ui", "persona": "any", "say": "Choose the notebook the experiment belongs to." },
+        { "target": "fld_experiment_title", "effect": "ui", "persona": "any", "say": "Type a title for the experiment." },
+        { "target": "btn_create_experiment", "effect": "write", "persona": "any", "say": "Click Create experiment." }
+      ]
+    },
+    "log_assay_entry": {
+      "title": "Log an assay result with sample metadata",
+      "summary": "Record a plate readout on a draft experiment and attach the sample's metadata from the plate record.",
+      "needsKey": "which experiment, for example EXP-0412",
+      "keywords": ["log entry", "log assay", "assay result", "record result", "log result", "enter readout", "add entry", "sample metadata", "metadata", "binding assay", "plate readout", "record a readout", "record readout", "log a readout", "log readout", "readout for", "add a readout", "readout"],
+      "steps": [
+        { "target": "nav_experiments", "effect": "ui", "persona": "any", "say": "Open Experiments in the left menu." },
+        { "target": "btn_open_experiment", "effect": "ui", "persona": "any", "say": "Open the experiment you want to add the result to." },
+        { "target": "btn_log_entry", "effect": "ui", "persona": "any", "say": "Click Log entry." },
+        { "target": "fld_entry_plate", "effect": "ui", "persona": "any", "say": "Pick the plate you ran." },
+        { "target": "fld_entry_readout", "effect": "ui", "persona": "any", "say": "Type the readout." },
+        { "target": "btn_save_entry", "effect": "write", "persona": "any", "say": "Click Save entry." },
+        { "target": "btn_add_metadata", "effect": "ui", "persona": "any", "say": "Click Attach sample metadata." },
+        { "target": "fld_metadata_entry", "effect": "ui", "persona": "any", "say": "Choose the entry you just saved." },
+        { "target": "fld_metadata_sample", "effect": "ui", "persona": "any", "say": "Pick the sample on that plate. Its values are copied from the plate record." },
+        { "target": "btn_attach_metadata", "effect": "write", "persona": "any", "say": "Click Attach metadata." }
+      ]
+    },
+    "request_witness_signoff": {
+      "title": "Get an experiment witnessed",
+      "summary": "The scientist sends the experiment to the witness, then the witness signs. Signing cannot be undone, so the page always asks first.",
+      "needsKey": "which experiment, for example EXP-0412",
+      "keywords": ["witness", "sign off", "signoff", "sign experiment", "sign exp", "approve experiment", "get witnessed", "send to witness", "countersign", "sign it", "sign the experiment", "sign as witness"],
+      "steps": [
+        { "target": "nav_experiments", "effect": "ui", "persona": "any", "say": "Open Experiments in the left menu." },
+        { "target": "btn_open_experiment", "effect": "ui", "persona": "any", "say": "Open the experiment to be witnessed." },
+        { "target": "btn_request_witness", "effect": "write", "persona": "scientist", "say": "As the scientist, click Send to witness." },
+        { "target": "persona_witness", "effect": "ui", "persona": "any", "say": "Switch your role to Witness. Only a person can do this, never the assistant." },
+        { "target": "btn_sign_off", "effect": "irreversible", "persona": "witness", "say": "As the witness, click Sign as witness. The page asks you to confirm because this cannot be undone." }
+      ]
+    },
+    "switch_to_witness": {
+      "title": "Switch to the Witness role",
+      "summary": "Change who you are in the notebook, so the witness's buttons appear. Only a person can switch roles, never the assistant.",
+      "keywords": ["switch to witness", "become witness", "witness role", "change role", "switch role", "role switch", "act as witness", "be the witness"],
+      "steps": [
+        { "target": "persona_witness", "effect": "ui", "persona": "any", "say": "Under Your role in the left menu, click Witness. Only a person can do this, never the assistant." }
+      ]
+    },
+    "switch_to_scientist": {
+      "title": "Switch back to the Scientist role",
+      "summary": "Go back to the scientist's buttons. Only a person can switch roles, never the assistant.",
+      "keywords": ["switch to scientist", "become scientist", "scientist role", "back to scientist", "act as scientist", "be the scientist"],
+      "steps": [
+        { "target": "persona_scientist", "effect": "ui", "persona": "any", "say": "Under Your role in the left menu, click Scientist. Only a person can do this, never the assistant." }
+      ]
+    },
+    "view_audit_trail": {
+      "title": "See who changed what",
+      "summary": "The audit trail lists every change, who made it, and whether the assistant did.",
+      "keywords": ["audit", "audit trail", "history", "who changed", "change log", "activity log"],
+      "steps": [
+        { "target": "nav_audit", "effect": "ui", "persona": "any", "say": "Open Audit trail in the left menu." },
+        { "target": "audit_list", "effect": "ui", "persona": "any", "say": "Every change is listed here, with who made it and whether the assistant did." }
+      ]
+    }
+  },
+  "intents": {
+    "nav.notebooks": { "target": "nav_notebooks", "effect": "ui", "label": "Notebooks" },
+    "notebook.new": { "target": "btn_new_notebook", "effect": "ui", "label": "New notebook" },
+    "nav.plates": { "target": "nav_plates", "effect": "ui", "label": "Plates" },
+    "nav.experiments": { "target": "nav_experiments", "effect": "ui", "label": "Experiments" },
+    "experiment.new": { "target": "btn_new_experiment", "effect": "ui", "label": "New experiment" },
+    "experiment.open": { "target": "btn_open_experiment", "effect": "ui", "label": "Open an experiment" },
+    "entry.log": { "target": "btn_log_entry", "effect": "ui", "label": "Log entry" },
+    "entry.metadata": { "target": "btn_add_metadata", "effect": "ui", "label": "Attach sample metadata" },
+    "witness.request": { "target": "btn_request_witness", "effect": "write", "label": "Send to witness" }
+  },
+  "unsupported": {
+    "terms": ["export", "import", "delete", "remove", "share", "email", "print", "download", "upload", "rename", "duplicate", "archive", "merge", "unsign", "undo"],
+    "say": "Benchwise has no control for that."
+  }
+}

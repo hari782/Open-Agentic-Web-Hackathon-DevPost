@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "consortium_hub",
+      "front_man": "hub_coordinator",
+      "aliases": [
+        "consortium_hub",
+        "hub_coordinator"
+      ],
+      "url": "consortium_hub"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

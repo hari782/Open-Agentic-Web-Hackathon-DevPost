@@ -1,0 +1,26 @@
+{
+  "name": "handrail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HANDRAIL: websites that teach themselves. Open Agentic Web Challenge entry (Benchwise, LabTrack and the Consortium Hub).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sync-runtime": "node tools/sync-runtime.mjs",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "test": "node tools/run-tests.mjs unit",
+    "test:e2e": "node tools/run-tests.mjs e2e",
+    "gate": "node tools/check-gate.mjs",
+    "audit": "node tools/handrail-audit.mjs",
+    "test:llm": "node tools/run-llm-tests.mjs",
+    "evidence": "node tools/evidence/run.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "puppeteer-core": "^24.43.1"
+  }
+}

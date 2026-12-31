@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="LabTrack is a lab management app for projects, protocols, runs and a freezer inventory. A second HANDRAIL demo site, used to test the Consortium Hub.">
+    <meta name="theme-color" content="#f5f1e8">
+    <title>LabTrack · projects, protocols, runs and inventory</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assistant.css">
+    <link rel="stylesheet" href="guide.css">
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/guide-boot.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#screen">Skip to the page</a>
+    <header class="top">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">LT</span><span class="brand-text">Lab<b>Track</b></span></a>
+      <nav id="nav" aria-label="Main navigation"></nav>
+      <button type="button" class="btn small ghost" data-action="reset-demo">Reset demo data</button>
+    </header>
+    <main class="page">
+      <p class="banner" id="demo-note">Demo data: synthetic, made up for this demo. No real samples, people or results. Changes last until you reload this page. LabTrack is a second demo site, used to test the Consortium Hub.</p>
+      <h1 id="screen-title">Overview</h1>
+      <div id="link-banner" class="link-banner" hidden role="status"></div>
+      <div id="hr-trail" class="hr-trail" hidden aria-label="Guided steps"></div>
+      <section id="screen" aria-live="off" aria-labelledby="screen-title"></section>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask LabTrack</h2>
+        <p>Ask how to do something in LabTrack. It checks every step against this live page before it shows you.</p>
+        <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+      <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+      <p id="hr-live" class="visually-hidden" role="alert" aria-live="assertive"></p>
+    </main>
+    <footer><p>LabTrack · a HANDRAIL demo site for the Open Agentic Web Challenge · Apache-2.0 · all data is synthetic</p></footer>
+  </body>
+</html>

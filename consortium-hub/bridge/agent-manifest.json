@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "consortium_hub"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

@@ -1,0 +1,53 @@
+/* Visual effects. Everything here is decoration and is switched off by
+   prefers-reduced-motion. Nothing covers the chat box or steals focus, so the
+   conformance page driver can still find and use the controls. */
+#fx-canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0.75; }
+.aurora { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.aurora i { position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%; opacity: 0.32; will-change: transform; animation: drift 26s ease-in-out infinite alternate; }
+.aurora i:nth-child(1) { background: radial-gradient(closest-side, #6d5dfc, rgba(109, 93, 252, 0)); left: -18vmax; top: -22vmax; }
+.aurora i:nth-child(2) { background: radial-gradient(closest-side, #0ea5e9, rgba(14, 165, 233, 0)); right: -22vmax; top: 8vmax; animation-duration: 32s; animation-delay: -8s; }
+.aurora i:nth-child(3) { background: radial-gradient(closest-side, #a855f7, rgba(168, 85, 247, 0)); left: 22vw; bottom: -34vmax; animation-duration: 38s; animation-delay: -16s; opacity: 0.22; }
+@keyframes drift { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(6vmax, 4vmax, 0) scale(1.18); } }
+
+.grad { background: linear-gradient(100deg, #a99bff 0%, #22d3ee 45%, #a99bff 90%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 7s linear infinite; }
+@keyframes sheen { to { background-position: -220% 0; } }
+.glow { box-shadow: 0 0 0 0 rgba(124, 108, 255, 0.6); animation: pulse 2.6s ease-out infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 16px rgba(124, 108, 255, 0); } 100% { box-shadow: 0 0 0 0 rgba(124, 108, 255, 0); } }
+
+.reveal { opacity: 0; transform: translateY(18px); animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
+.hero-inner .reveal:nth-child(1) { animation-delay: 0.05s; }
+.hero-inner .reveal:nth-child(2) { animation-delay: 0.18s; }
+.hero-inner .reveal:nth-child(3) { animation-delay: 0.32s; }
+.hero-inner .reveal:nth-child(4) { animation-delay: 0.46s; }
+.hero-inner .reveal:nth-child(5) { animation-delay: 0.6s; }
+@keyframes rise { to { opacity: 1; transform: none; } }
+
+.orbit { position: relative; width: min(360px, 70vw); aspect-ratio: 1; border-radius: 50%; border: 1px dashed rgba(124, 108, 255, 0.45); display: grid; place-items: center; animation: spin 24s linear infinite; transform-style: preserve-3d; }
+.orbit::before, .orbit::after { content: ""; position: absolute; border-radius: 50%; border: 1px solid rgba(34, 211, 238, 0.35); }
+.orbit::before { inset: 14%; transform: rotateX(68deg); }
+.orbit::after { inset: 28%; transform: rotateY(68deg); border-color: rgba(168, 85, 247, 0.4); }
+.core { width: 26%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #fff, #7c6cff 45%, #22d3ee); box-shadow: 0 0 60px rgba(124, 108, 255, 0.8), 0 0 120px rgba(34, 211, 238, 0.4); animation: breathe 4s ease-in-out infinite; }
+.atom { position: absolute; width: 16px; height: 16px; border-radius: 50%; box-shadow: 0 0 18px currentColor; }
+.a1 { color: #22d3ee; background: #22d3ee; top: 2%; left: 48%; }
+.a2 { color: #a855f7; background: #a855f7; bottom: 12%; left: 8%; }
+.a3 { color: #34d399; background: #34d399; bottom: 18%; right: 4%; }
+@keyframes spin { to { transform: rotateZ(360deg); } }
+@keyframes breathe { 50% { transform: scale(1.12); } }
+
+.tilt { transform-style: preserve-3d; transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; will-change: transform; }
+.tilt:hover { border-color: rgba(124, 108, 255, 0.6); box-shadow: 0 22px 60px rgba(76, 58, 200, 0.35); }
+.tile-n { display: inline-block; }
+[data-screen] > * { animation: fadein 0.45s ease both; }
+@keyframes fadein { from { opacity: 0; transform: translateY(8px); } }
+.card, .tile, .panel { position: relative; overflow: hidden; }
+.card::after, .tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.07) 48%, transparent 66%); transform: translateX(-120%); transition: transform 0.7s ease; pointer-events: none; }
+.card:hover::after, .tile:hover::after { transform: translateX(120%); }
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora i, .grad, .glow, .orbit, .core, [data-screen] > * { animation: none; }
+  .reveal { animation: none; opacity: 1; transform: none; }
+  .tilt, .btn, .nav-item { transition: none; }
+  .card::after, .tile::after { display: none; }
+  html { scroll-behavior: auto; }
+  #fx-canvas { display: none; }
+}

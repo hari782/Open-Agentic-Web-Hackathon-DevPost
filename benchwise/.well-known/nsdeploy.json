@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "benchwise",
+      "front_man": "benchwise_guide",
+      "aliases": [
+        "benchwise",
+        "benchwise_guide"
+      ],
+      "url": "benchwise"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

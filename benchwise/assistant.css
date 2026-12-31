@@ -1,0 +1,56 @@
+/* Assistant mount overrides (from the official template, tuned for the dark theme).
+   The runtime reads the --ns-* variables for its chat, settings and agent panels. White
+   text sits on --ns-primary and --ns-accent, so both keep contrast above 4.5:1 with white. */
+#agent-app {
+  --ns-font: system-ui, sans-serif;
+  --ns-bg: #ffffff;
+  --ns-fg: #1f2328;
+  --ns-primary: #5b4bd8;
+  --ns-accent: #5b4bd8;
+  --ns-border: #d0d7de;
+  --ns-panelbg: #ffffff;
+  --ns-msgbg: #eef0fb;
+  --ns-muted: #59636e;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.assistant-tools { display: grid; gap: 12px; margin: 12px 0; }
+/* The runtime draws its settings text for a light panel (dark text, grey hints), so the panel
+   is light too. On the dark page it measured 2.9:1; on white every line is above 4.5:1. */
+.assistant-settings { background: #ffffff; color: #1f2328; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.assistant-settings summary { cursor: pointer; font-weight: 600; color: #1f2328; }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 640px; }
+#agent-app .ns-chat { background: var(--ns-bg); border-radius: var(--radius); }
+#agent-app input[type="checkbox"], #agent-app input[type="radio"] { width: auto; }
+#agent-app .ns-header { flex-wrap: wrap; }
+#agent-app [data-ns-slot="header"] { background: #ffffff; color: #1f2328; border-radius: var(--radius) var(--radius) 0 0; padding: 4px 6px; }
+#agent-app [data-ns-slot="header"] * { color: inherit; }
+#agent-app [data-ns-slot="header"] .ns-pill, #agent-app [data-ns-slot="header"] button { color: revert-layer; }
+#agent-app .ns-settings-body label { margin: 4px 0; font-weight: 400; }
+#agent-app .ns-w-label { font-family: inherit; }
+#agent-app .ns-widget label { margin: 0; }
+#agent-app .ns-w-radio label, #agent-app .ns-w-multi label, #agent-app .ns-w-toggle { font-weight: 400; }
+#agent-app .ns-w-toggle { font-size: 13px; }
+#agent-app button { margin: 0; }
+#agent-app .ns-w-choice { color: var(--ns-fg); }
+#agent-app .ns-devtoggle:not(.on):hover, #agent-app .ns-modal-close:hover { background: transparent; }
+#agent-app .ns-w-choice:disabled:hover { background: #fafbfc; }
+#agent-app .ns-consent { background: #fffbeb; }
+#agent-app .ns-msgs:has(.ns-consent-actions) > .ns-turn-status { display: none; }
+#agent-app .ns-msg { overflow-wrap: break-word; }
+#agent-app .ns-consent-actions { flex-wrap: wrap; }
+#agent-app .ns-consent-actions button { white-space: nowrap; }
+body > dialog h2 { margin: 0 0 12px; font: 700 1.25em system-ui, sans-serif; }
+body > dialog button { margin-right: 8px; }
+.assistant-review { max-width: 640px; width: 85%; max-height: 85vh; overflow: auto; border: 1px solid #888; border-radius: 14px; padding: 24px; font: 16px system-ui, sans-serif; background: #fff; color: #1f2328; }
+.assistant-review dl { display: grid; grid-template-columns: fit-content(40%) 1fr; gap: 4px 16px; margin: 12px 0; }
+.assistant-review dt { font-weight: 600; }
+.assistant-review dd { margin: 0; overflow-wrap: anywhere; }
+.assistant-review details { margin: 12px 0; }
+.assistant-review pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.assistant-review button { background: #5b4bd8; color: #fff; border: 0; border-radius: 8px; padding: 9px 16px; cursor: pointer; font: inherit; font-weight: 600; }
+.assistant-review .assistant-decline { background: transparent; color: inherit; border: 1px solid currentColor; }
+@media (max-width: 760px) {
+  .assistant-review dl { grid-template-columns: 1fr; gap: 0; }
+  .assistant-review dd { margin-bottom: 8px; }
+}

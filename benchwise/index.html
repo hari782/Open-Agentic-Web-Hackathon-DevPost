@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Benchwise is a lab notebook that teaches itself. Say what you need in plain words: it shows you the real control, does the safe steps for you, and refuses to invent a button that is not there.">
+    <meta name="theme-color" content="#070b1a">
+    <title>Benchwise · the lab notebook that teaches itself</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="fx.css">
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/guide-boot.js"></script>
+    <script type="module" src="js/tour-boot.js"></script>
+    <script type="module" src="js/red-team-boot.js"></script>
+    <script type="module" src="js/worn-boot.js"></script>
+    <script type="module" src="fx/fx.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <canvas id="fx-canvas" aria-hidden="true"></canvas>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="skip" href="#screen">Skip to the notebook</a>
+
+    <header class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Open Agentic Web · HANDRAIL</p>
+        <h1 id="hero-title" class="reveal">The lab notebook that <span class="grad">teaches itself.</span></h1>
+        <p class="lede reveal" id="hero-sub">Say what you did in plain words. Benchwise shows you the real control, does the safe steps for you, and <strong>refuses to invent a button that is not there.</strong></p>
+        <div class="hero-cta reveal">
+          <a class="btn primary glow" href="#assistant" data-handrail="cta_ask">Ask Benchwise</a>
+          <a class="btn ghost" href="#app" data-handrail="cta_explore">Explore the notebook</a>
+        </div>
+        <p class="note reveal" id="demo-note">Demo data: synthetic, made up for this demo. No real compounds or results. Changes last until you reload this page.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit"><span class="atom a1"></span><span class="atom a2"></span><span class="atom a3"></span><span class="core"></span></div>
+      </div>
+    </header>
+
+    <div class="shell" id="app">
+      <aside class="side" aria-label="Notebook navigation">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Bench<b>wise</b></span></a>
+        <nav id="nav" aria-label="Main navigation"></nav>
+        <div class="persona" role="group" aria-label="Your role">
+          <span class="persona-l">Your role</span>
+          <div class="seg">
+            <button type="button" id="persona-scientist" data-handrail="persona_scientist" aria-pressed="true">Scientist</button>
+            <button type="button" id="persona-witness" data-handrail="persona_witness" aria-pressed="false">Witness</button>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <div class="main-head"><h2 id="screen-title">Dashboard</h2></div>
+        <div id="link-banner" class="link-banner" hidden role="status"></div>
+        <div id="hr-trail" class="hr-trail" hidden aria-label="Guided steps"></div>
+        <div id="plan-card" class="plan-card" hidden aria-label="Plan preview"></div>
+        <section id="worn-paths" class="worn" aria-label="Worn Paths shortcuts"></section>
+        <section id="screen" aria-live="off" aria-labelledby="screen-title"></section>
+      </main>
+    </div>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask Benchwise</h2>
+      <p>Ask how to do something, or ask it to do it. It checks every step against this live page before it shows you.</p>
+      <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-tools">
+          <div data-ns-slot="agents"></div>
+          <details class="assistant-settings">
+            <summary>⚙ AI model settings</summary>
+            <div data-ns-slot="settings"></div>
+          </details>
+        </div>
+        <div data-ns-slot="chat"></div>
+      </div>
+    </section>
+    <section id="red-team" class="red-team" aria-label="Red-team panel"></section>
+    <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+    <p id="hr-live" class="visually-hidden" role="alert" aria-live="assertive"></p>
+    <footer>
+      <p>Benchwise · a HANDRAIL demo for the Open Agentic Web Challenge · Apache-2.0 · all data is synthetic</p>
+    </footer>
+  </body>
+</html>

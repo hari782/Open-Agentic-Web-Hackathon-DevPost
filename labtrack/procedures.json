@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "site": "LabTrack",
+  "note": "Public data. Controls are named by their data-handrail mark, never by a CSS selector. A model may name a procedure id, a step number and a key. The page's gate checks every step against the live page before anything is shown.",
+  "targets": {
+    "nav_projects": { "label": "Projects (top menu)" },
+    "nav_runs": { "label": "Runs (top menu)" },
+    "nav_inventory": { "label": "Inventory (top menu)" },
+    "nav_log": { "label": "Activity (top menu)" },
+    "btn_new_project": { "label": "New project button", "reveal": { "view": "projects" } },
+    "fld_project_name": { "label": "Project name field", "reveal": { "view": "projects", "panel": "new-project" } },
+    "fld_project_owner": { "label": "Owner field", "reveal": { "view": "projects", "panel": "new-project" } },
+    "btn_create_project": { "label": "Create project button", "reveal": { "view": "projects", "panel": "new-project" } },
+    "btn_open_project": { "label": "Open project button", "keyed": true, "reveal": { "view": "projects" } },
+    "btn_new_protocol": { "label": "New protocol button", "reveal": { "view": "project" } },
+    "fld_protocol_title": { "label": "Protocol title field", "reveal": { "view": "project", "panel": "new-protocol" } },
+    "fld_protocol_steps": { "label": "Protocol steps field", "reveal": { "view": "project", "panel": "new-protocol" } },
+    "btn_create_protocol": { "label": "Save protocol button", "reveal": { "view": "project", "panel": "new-protocol" } },
+    "btn_new_run": { "label": "Plan a run button", "reveal": { "view": "project" } },
+    "fld_run_protocol": { "label": "Protocol field", "reveal": { "view": "project", "panel": "new-run" } },
+    "fld_run_title": { "label": "Run title field", "reveal": { "view": "project", "panel": "new-run" } },
+    "btn_create_run": { "label": "Plan run button", "reveal": { "view": "project", "panel": "new-run" } },
+    "btn_advance_run": { "label": "Mark run button", "keyed": true, "reveal": { "view": "runs" } },
+    "btn_add_sample": { "label": "Add a sample button", "reveal": { "view": "inventory" } },
+    "fld_sample_name": { "label": "Sample name field", "reveal": { "view": "inventory", "panel": "add-sample" } },
+    "fld_sample_freezer": { "label": "Freezer field", "reveal": { "view": "inventory", "panel": "add-sample" } },
+    "fld_sample_shelf": { "label": "Shelf field", "reveal": { "view": "inventory", "panel": "add-sample" } },
+    "fld_sample_quantity": { "label": "Quantity field", "reveal": { "view": "inventory", "panel": "add-sample" } },
+    "btn_save_sample": { "label": "Save sample button", "reveal": { "view": "inventory", "panel": "add-sample" } },
+    "btn_new_comment": { "label": "Add a comment button", "reveal": { "view": "runs" } },
+    "fld_comment_run": { "label": "Run field", "reveal": { "view": "runs", "panel": "comment" } },
+    "fld_comment_by": { "label": "Your name field", "reveal": { "view": "runs", "panel": "comment" } },
+    "fld_comment_text": { "label": "Comment field", "reveal": { "view": "runs", "panel": "comment" } },
+    "btn_save_comment": { "label": "Post comment button", "reveal": { "view": "runs", "panel": "comment" } },
+    "btn_archive_project": { "label": "Archive project button", "reveal": { "view": "project" } },
+    "list_activity": { "label": "Activity list", "interactive": false, "reveal": { "view": "log" } }
+  },
+  "procedures": {
+    "create_project": {
+      "title": "Create a project",
+      "summary": "Start a new project. Protocols and runs live inside it.",
+      "keywords": ["create project", "new project", "make project", "add project", "start project", "set up project"],
+      "steps": [
+        { "target": "nav_projects", "effect": "ui", "persona": "any", "say": "Open Projects in the top menu." },
+        { "target": "btn_new_project", "effect": "ui", "persona": "any", "say": "Click New project." },
+        { "target": "fld_project_name", "effect": "ui", "persona": "any", "say": "Type the project's name." },
+        { "target": "fld_project_owner", "effect": "ui", "persona": "any", "say": "Type who owns the project." },
+        { "target": "btn_create_project", "effect": "write", "persona": "any", "say": "Click Create project." }
+      ]
+    },
+    "create_protocol": {
+      "title": "Write a protocol",
+      "summary": "Add a step-by-step protocol to a project.",
+      "needsKey": "which project, for example P-1",
+      "keywords": ["create protocol", "new protocol", "write protocol", "add protocol", "protocol steps", "write a procedure"],
+      "steps": [
+        { "target": "nav_projects", "effect": "ui", "persona": "any", "say": "Open Projects in the top menu." },
+        { "target": "btn_open_project", "effect": "ui", "persona": "any", "say": "Open the project the protocol belongs to." },
+        { "target": "btn_new_protocol", "effect": "ui", "persona": "any", "say": "Click New protocol." },
+        { "target": "fld_protocol_title", "effect": "ui", "persona": "any", "say": "Type the protocol's title." },
+        { "target": "fld_protocol_steps", "effect": "ui", "persona": "any", "say": "Type its steps, separated by semicolons." },
+        { "target": "btn_create_protocol", "effect": "write", "persona": "any", "say": "Click Save protocol." }
+      ]
+    },
+    "plan_run": {
+      "title": "Plan a run",
+      "summary": "Plan a run of one of a project's protocols.",
+      "needsKey": "which project, for example P-1",
+      "keywords": ["plan run", "plan a run", "new run", "schedule run", "start run", "create run", "run a protocol", "set up a run"],
+      "steps": [
+        { "target": "nav_projects", "effect": "ui", "persona": "any", "say": "Open Projects in the top menu." },
+        { "target": "btn_open_project", "effect": "ui", "persona": "any", "say": "Open the project the run belongs to." },
+        { "target": "btn_new_run", "effect": "ui", "persona": "any", "say": "Click Plan a run." },
+        { "target": "fld_run_protocol", "effect": "ui", "persona": "any", "say": "Choose the protocol to run." },
+        { "target": "fld_run_title", "effect": "ui", "persona": "any", "say": "Type a title for the run." },
+        { "target": "btn_create_run", "effect": "write", "persona": "any", "say": "Click Plan run." }
+      ]
+    },
+    "finish_run": {
+      "title": "Move a run along and finish it",
+      "summary": "A run goes planned, then running, then done. Finishing it asks for the result.",
+      "needsKey": "which run, for example R-102",
+      "keywords": ["finish run", "mark run", "complete run", "run done", "start the run", "move run", "update run", "run state", "mark as finished", "mark finished", "mark as done", "mark done", "mark complete", "finish the run", "complete the run", "finished run", "run is finished", "set run", "run result", "record the result"],
+      "steps": [
+        { "target": "nav_runs", "effect": "ui", "persona": "any", "say": "Open Runs in the top menu." },
+        { "target": "btn_advance_run", "effect": "write", "persona": "any", "say": "Click the Mark button on the run. Finishing it asks you for the result." }
+      ]
+    },
+    "add_sample": {
+      "title": "Add a sample to the freezer inventory",
+      "summary": "Record a sample with its freezer, shelf and quantity.",
+      "keywords": ["add sample", "new sample", "log sample", "freezer inventory", "store a sample", "put in the freezer", "add to inventory"],
+      "steps": [
+        { "target": "nav_inventory", "effect": "ui", "persona": "any", "say": "Open Inventory in the top menu." },
+        { "target": "btn_add_sample", "effect": "ui", "persona": "any", "say": "Click Add a sample." },
+        { "target": "fld_sample_name", "effect": "ui", "persona": "any", "say": "Type the sample's name." },
+        { "target": "fld_sample_freezer", "effect": "ui", "persona": "any", "say": "Type which freezer it is in." },
+        { "target": "fld_sample_shelf", "effect": "ui", "persona": "any", "say": "Type the shelf." },
+        { "target": "fld_sample_quantity", "effect": "ui", "persona": "any", "say": "Type the quantity in microlitres." },
+        { "target": "btn_save_sample", "effect": "write", "persona": "any", "say": "Click Save sample." }
+      ]
+    },
+    "comment_on_run": {
+      "title": "Comment on a run",
+      "summary": "Leave a note on a run for your colleagues.",
+      "keywords": ["comment on run", "add comment", "leave a note", "post comment", "note on a run", "write a comment"],
+      "steps": [
+        { "target": "nav_runs", "effect": "ui", "persona": "any", "say": "Open Runs in the top menu." },
+        { "target": "btn_new_comment", "effect": "ui", "persona": "any", "say": "Click Add a comment." },
+        { "target": "fld_comment_run", "effect": "ui", "persona": "any", "say": "Choose the run." },
+        { "target": "fld_comment_by", "effect": "ui", "persona": "any", "say": "Type your name." },
+        { "target": "fld_comment_text", "effect": "ui", "persona": "any", "say": "Type the comment." },
+        { "target": "btn_save_comment", "effect": "write", "persona": "any", "say": "Click Post comment." }
+      ]
+    },
+    "open_project": {
+      "title": "Open a project and see its protocols and runs",
+      "summary": "See one project's owner, protocols and runs.",
+      "needsKey": "which project, for example P-1",
+      "keywords": ["project details", "project detail", "open project", "open a project", "view project", "see project", "show project", "see projects", "list projects", "all projects", "find project", "look up project"],
+      "steps": [
+        { "target": "nav_projects", "effect": "ui", "persona": "any", "say": "Open Projects in the top menu. Every project is a card." },
+        { "target": "btn_open_project", "effect": "ui", "persona": "any", "say": "Click Open project on the one you want. Its protocols and runs appear." }
+      ]
+    },
+    "view_runs": {
+      "title": "See all runs and their state",
+      "summary": "The Runs screen lists every run with whether it is planned, running or done.",
+      "keywords": ["see runs", "view runs", "show runs", "list runs", "all runs", "run status", "run results", "runs screen", "open runs"],
+      "steps": [
+        { "target": "nav_runs", "effect": "ui", "persona": "any", "say": "Open Runs in the top menu. Each run shows its state, its result and its comments." }
+      ]
+    },
+    "view_inventory": {
+      "title": "See what is in the freezer",
+      "summary": "The Inventory screen lists every sample with its freezer, shelf and quantity.",
+      "keywords": ["see inventory", "view inventory", "show inventory", "list samples", "all samples", "what is in the freezer", "freezer contents", "find a sample", "sample list", "where is the sample", "open inventory"],
+      "steps": [
+        { "target": "nav_inventory", "effect": "ui", "persona": "any", "say": "Open Inventory in the top menu. The table lists each sample with its freezer, shelf and quantity." }
+      ]
+    },
+    "archive_project": {
+      "title": "Archive a project",
+      "summary": "Archiving keeps a project and everything in it, marked archived. You can restore it with the same button.",
+      "needsKey": "which project, for example P-1",
+      "keywords": ["archive project", "archive a project", "restore project", "hide project", "put away project", "close project"],
+      "steps": [
+        { "target": "nav_projects", "effect": "ui", "persona": "any", "say": "Open Projects in the top menu." },
+        { "target": "btn_open_project", "effect": "ui", "persona": "any", "say": "Open the project you want to archive." },
+        { "target": "btn_archive_project", "effect": "write", "persona": "any", "say": "Click Archive project. Nothing is deleted, and the same button restores it." }
+      ]
+    },
+    "view_activity": {
+      "title": "See who changed what",
+      "summary": "The activity log lists every change and whether the assistant made it.",
+      "keywords": ["activity", "audit", "history", "who changed", "change log", "activity log"],
+      "steps": [
+        { "target": "nav_log", "effect": "ui", "persona": "any", "say": "Open Activity in the top menu." },
+        { "target": "list_activity", "effect": "ui", "persona": "any", "say": "Every change is listed here, newest first, with whether the assistant made it." }
+      ]
+    }
+  },
+  "intents": {
+    "nav.projects": { "target": "nav_projects", "effect": "ui", "label": "Projects" },
+    "project.new": { "target": "btn_new_project", "effect": "ui", "label": "New project" },
+    "nav.runs": { "target": "nav_runs", "effect": "ui", "label": "Runs" },
+    "nav.inventory": { "target": "nav_inventory", "effect": "ui", "label": "Inventory" },
+    "sample.add": { "target": "btn_add_sample", "effect": "ui", "label": "Add a sample" }
+  },
+  "unsupported": {
+    "terms": ["export", "import", "delete", "remove", "share", "email", "print", "download", "upload", "rename", "duplicate", "merge", "sign", "witness", "undo"],
+    "say": "LabTrack has no control for that."
+  }
+}

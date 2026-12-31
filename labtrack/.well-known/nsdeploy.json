@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "labtrack",
+      "front_man": "labtrack_guide",
+      "aliases": [
+        "labtrack",
+        "labtrack_guide"
+      ],
+      "url": "labtrack"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

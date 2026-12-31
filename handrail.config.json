@@ -1,0 +1,13 @@
+{
+  "_comment": "Origins of the three sites. 'local' is used by tools/serve.mjs and the gate runs. 'prod' is what you deploy: create three Cloudflare Pages projects with these names (or edit the URLs here), then run: node tools/build.mjs --env prod",
+  "local": {
+    "benchwise": "http://127.0.0.1:8080",
+    "hub": "http://localhost:8081",
+    "labtrack": "http://[::1]:8082"
+  },
+  "prod": {
+    "benchwise": "https://handrail-benchwise.pages.dev",
+    "hub": "https://handrail-hub.pages.dev",
+    "labtrack": "https://handrail-labtrack.pages.dev"
+  }
+}
